@@ -15,7 +15,7 @@
 
 ## About Me
 
-I'm a software engineer focused on backend systems. I build services in C# and .NET, and I enjoy figuring out what happens when jobs overlap, transactions fail, or messages need to be retried.
+I'm a software engineer focused on backend systems. I build services in C# and .NET, and I enjoy working through what happens when jobs overlap, transactions fail, or messages need to be retried.
 
 | Quick info | |
 | --- | --- |
@@ -27,16 +27,16 @@ I'm a software engineer focused on backend systems. I build services in C# and .
 
 ## Tech Stack
 
-**Backend** · C# · .NET · ASP.NET Core  
-**APIs** · gRPC · Protocol Buffers · REST  
-**Data** · SQL Server · Redis  
-**Patterns** · Outbox · Background jobs · Idempotent processing
+- **Backend** · C# · .NET · ASP.NET Core
+- **APIs** · gRPC · Protocol Buffers · REST
+- **Data** · SQL Server · Redis
+- **Patterns** · Outbox · Background jobs · Idempotent processing
 
 ## Damdast
 
 Damdast is my side project. Its English-learning section brings essay writing, vocabulary practice, and a study calendar into one place.
 
-[Explore Damdast](https://github.com/YOUR_USERNAME/YOUR_DAMDAST_REPO)
+[Browse my repositories](https://github.com/FindFara?tab=repositories)
 
 ## Currently Working On
 
@@ -47,23 +47,16 @@ Damdast is my side project. Its English-learning section brings essay writing, v
 ## GitHub Activity
 
 <p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&amp;bg_color=0d1729&amp;color=9ccaff&amp;line=38bdf8&amp;point=bfdbfe&amp;area=true&amp;area_color=2563eb&amp;hide_border=true"
-    alt="GitHub contribution activity"
-  />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=FindFara&amp;bg_color=0d1729&amp;color=9ccaff&amp;line=38bdf8&amp;point=bfdbfe&amp;area=true&amp;area_color=2563eb&amp;hide_border=true" alt="Fara's GitHub contribution activity" />
 </p>
 
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0d1729&amp;title_color=60a5fa&amp;text_color=dbeafe&amp;icon_color=38bdf8"
-    alt="GitHub statistics"
-  />
+  <img src="https://github-readme-stats.vercel.app/api?username=FindFara&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0d1729&amp;title_color=60a5fa&amp;text_color=dbeafe&amp;icon_color=38bdf8" alt="Fara's GitHub statistics" />
 </p>
 
 ## Links
 
 <p align="center">
-  <a href="https://github.com/YOUR_USERNAME">GitHub</a> ·
-  <a href="https://github.com/YOUR_USERNAME?tab=repositories">Repositories</a> ·
-  <a href="https://github.com/YOUR_USERNAME/YOUR_DAMDAST_REPO">Damdast</a>
+  <a href="https://github.com/FindFara">GitHub</a> ·
+  <a href="https://github.com/FindFara?tab=repositories">Repositories</a>
 </p>
