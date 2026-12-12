@@ -1,4 +1,4 @@
-### Hi 👋, I'm Hossein Khakpour.
+### Hi 👋, I'm Farad.
 
 - 💻 I'm a software engineer in fintech, building backend systems for financial operations.
 - 🛠️ I enjoy turning ideas into software that solves practical problems.
