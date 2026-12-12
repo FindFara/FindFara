@@ -1,62 +1,9 @@
-<h1 align="center">Hi, I'm Fara</h1>
+### Hi 👋, I'm Hossein Khakpour.
 
-<p align="center"><strong>Software Engineer</strong></p>
-<p align="center">Backend Systems · C# / .NET · APIs &amp; Data</p>
+- 💻 I'm a software engineer in fintech, building backend systems for financial operations.
+- 🛠️ I enjoy turning ideas into software that solves practical problems.
+- 🌱 I'm an open-source enthusiast. I believe in sharing what I learn and building on what others share.
 
-<p align="center">
-  <a href="#about-me">About</a> ·
-  <a href="#tech-stack">Tech Stack</a> ·
-  <a href="#damdast">Damdast</a> ·
-  <a href="#github-activity">Activity</a> ·
-  <a href="#links">Links</a>
-</p>
+### Find me at
 
----
-
-## About Me
-
-I'm a software engineer focused on backend systems. I build services in C# and .NET, and I enjoy working through what happens when jobs overlap, transactions fail, or messages need to be retried.
-
-| Quick info | |
-| --- | --- |
-| Focus | Backend engineering and reliable services |
-| Main stack | C#, .NET, SQL Server |
-| Service communication | gRPC and REST |
-| Interests | Concurrency, transactions, and the outbox pattern |
-| Side project | Damdast |
-
-## Tech Stack
-
-- **Backend** · C# · .NET · ASP.NET Core
-- **APIs** · gRPC · Protocol Buffers · REST
-- **Data** · SQL Server · Redis
-- **Patterns** · Outbox · Background jobs · Idempotent processing
-
-## Damdast
-
-Damdast is my side project. Its English-learning section brings essay writing, vocabulary practice, and a study calendar into one place.
-
-[Browse my repositories](https://github.com/FindFara?tab=repositories)
-
-## Currently Working On
-
-- [x] Build an English-learning section for Damdast
-- [ ] Prepare Damdast for open source
-- [ ] Document local setup and how to contribute
-
-## GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=FindFara&amp;bg_color=0d1729&amp;color=9ccaff&amp;line=38bdf8&amp;point=bfdbfe&amp;area=true&amp;area_color=2563eb&amp;hide_border=true" alt="Fara's GitHub contribution activity" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=FindFara&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0d1729&amp;title_color=60a5fa&amp;text_color=dbeafe&amp;icon_color=38bdf8" alt="Fara's GitHub statistics" />
-</p>
-
-## Links
-
-<p align="center">
-  <a href="https://github.com/FindFara">GitHub</a> ·
-  <a href="https://github.com/FindFara?tab=repositories">Repositories</a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/hossein-khakpour-664408244/) · [GitHub](https://github.com/FindFara)
